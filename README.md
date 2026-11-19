@@ -2,23 +2,17 @@
 
 Sitio estático (HTML + CSS + JS, sin build) de la Escuela de Karate Tradicional Guarsol, Sullana (Piura).
 
-## Reemplazar fotos (mismo nombre de archivo)
+## Fotos
 
-Sube las fotos reales a `assets/img/` con estos nombres exactos:
+Todas las fotos son reales de la escuela. Originales en `assets/photos/source/`, versiones web (WebP) en `assets/img/`:
 
-| Archivo | Qué foto |
-|---|---|
-| `logo.webp` | Logo del águila Guarsol (pídeme activarlo en el menú cuando lo subas) |
-| `sensei-arnaldo.webp` | Retrato del Sensei Arnaldo Guarnizo (vertical 4:5) |
-| `sensei-johnpool.webp` | Retrato del Sensei Johnpool Guarnizo (vertical 4:5) |
-| `hero.webp` | Foto principal de portada (horizontal) |
-| `tournament.webp`, `kata.webp`, `gi.webp`, `adults.webp` | Galería (horizontales) |
-
-Las fotos de galería actuales son de stock con licencia CC (créditos en el pie de página). Al reemplazarlas, actualiza ese texto.
+- `sensei-*.webp`: retratos recortados de los flyers; fondo unificado en oscuro con OpenAI (gpt-image-2), sin cambiar rostros.
+- `grupo-torii.webp` (portada), `dojo-entrenamiento.webp`, `grupo-playa.webp`, `dojo-vertical.webp` (galería).
+- `logo-emblema.webp`: emblema del águila sin fondo blanco (menú).
 
 ## Activar WhatsApp
 
-En `lib/manifest.js` escribe el número en `whatsapp` (ej. `"51987654321"`). Todos los botones pasan de Messenger a WhatsApp.
+WhatsApp activo: +51 916 493 901 (enlaces en `index.html` y `lib/manifest.js`).
 
 ## Publicar
 
