@@ -1,0 +1,57 @@
+{
+  "hero": {
+    "src": "assets/img/hero.jpg",
+    "title": "Karate",
+    "creator": "The Consortium",
+    "creator_url": "https://www.flickr.com/photos/29797746@N08",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/29797746@N08/5301698688",
+    "source": "flickr"
+  },
+  "kata": {
+    "src": "assets/img/kata.jpg",
+    "title": "Sedo Karate Kata",
+    "creator": "cheetah100",
+    "creator_url": "https://www.flickr.com/photos/58982967@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/58982967@N00/98492343",
+    "source": "flickr"
+  },
+  "adults": {
+    "src": "assets/img/adults.jpg",
+    "title": "karate training",
+    "creator": "Genista",
+    "creator_url": "https://www.flickr.com/photos/50457550@N00",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/50457550@N00/263238241",
+    "source": "flickr"
+  },
+  "gi": {
+    "src": "assets/img/gi.jpg",
+    "title": "karate training",
+    "creator": "Genista",
+    "creator_url": "https://www.flickr.com/photos/50457550@N00",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/50457550@N00/263237928",
+    "source": "flickr"
+  },
+  "tournament": {
+    "src": "assets/img/tournament.jpg",
+    "title": "Karate tournament",
+    "creator": "The Consortium",
+    "creator_url": "https://www.flickr.com/photos/29797746@N08",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/29797746@N08/4503836945",
+    "source": "flickr"
+  }
+}
