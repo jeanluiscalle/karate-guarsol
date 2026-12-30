@@ -451,6 +451,8 @@ em { font-style: normal; color: var(--red); }
 .footer-brand { font-family: var(--f-brand); font-size: 2rem; margin-bottom: .4rem; }
 .footer-h { font-family: var(--f-display); text-transform: uppercase; letter-spacing: .16em; font-size: .8rem; color: var(--gold); }
 .footer a { color: var(--paper-2); }
+.footer-credits .credit { margin-top: .5rem; }
+.footer-credits .credit a { color: var(--gold); }
 .footer-credits { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); font-size: .75rem; color: var(--muted); }
 @media (max-width: 720px) { .footer-grid { grid-template-columns: 1fr; } }
 
