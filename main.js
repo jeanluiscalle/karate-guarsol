@@ -42,7 +42,7 @@
     var onScroll = function () {
       var y = window.scrollY;
       nav.classList.toggle("is-scrolled", y > 30);
-      if (floatCta) floatCta.classList.toggle("is-shown", y > window.innerHeight * 0.8);
+      
     };
     window.addEventListener("scroll", onScroll, { passive: true });
     onScroll();
